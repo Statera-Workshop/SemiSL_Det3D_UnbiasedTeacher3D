@@ -1,0 +1,17 @@
+{
+ "name": "semi3d_unbiased_teacher_3d",
+ "group": "P4_SEMI3D",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the 10 % supervised reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.636,
+ "chance": 0.6361,
+ "first10_loss": 2.4974,
+ "last10_loss": 0.60957,
+ "gpu_h": 0.159,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 21:34",
+ "notes": "Unbiased Teacher (Liu et al. 2021) applied to 3D detection: fixed threshold, focal classification loss on pseudo labels, no unsupervised regression loss; class AP [0.881, 0.565, 0.462], reference [0.844, 0.58, 0.484]; 300 labelled / 2700 unlabelled scans, 12000 steps, 413712 pseudo boxes; peak VRAM 2.4 GiB; seed 777"
+}
